@@ -1,0 +1,10 @@
+# Keep the original paintings, drafts and local screenshots on this computer.
+*.png
+!art/icon-*.png
+/原画记录.md
+.DS_Store
+*.zip
+*.log
+node_modules/
+.env*
+!play-qr.png
